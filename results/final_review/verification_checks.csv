@@ -1,0 +1,51 @@
+check,status,detail
+Raw SHA-256 matches recorded input,PASS,a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f
+Raw shape,PASS,"(649, 33)"
+Raw education values valid before conversion,PASS,
+"Raw G3 integral, in range, and no missing values",PASS,
+15 zero grades retained,PASS,
+Manifest: results/autonomous/04_run.log,PASS,
+Manifest: results/autonomous/04_environment.txt,PASS,
+Manifest: results/autonomous/04_available_models.csv,PASS,
+Manifest: results/autonomous/04_model_calls.md,PASS,
+Manifest: results/autonomous/04_validation_checks.txt,PASS,
+Manifest: results/autonomous/04_sample_flow.csv,PASS,
+Manifest: results/autonomous/04_group_descriptives.csv,PASS,
+Manifest: results/autonomous/04_welch_test.csv,PASS,
+Manifest: results/autonomous/04_internal_consistency_check.csv,PASS,
+Manifest: results/autonomous/04_figure_g3_by_parent_tertiary.png,PASS,
+Manifest: results/autonomous/04_implementation_choices.md,PASS,
+Manifest: results/autonomous/04_interpretation.md,PASS,
+Manifest: data/derived/autonomous/student_por_analysis_sample.csv,PASS,
+Manifest: results/autonomous/04_completion_check.txt,PASS,
+Autonomous script matches historical correction-test hash,PASS,
+Workflow rerun matches saved table: 01_inspection_stats.csv,PASS,"Exact equality after pandas CSV parsing, including matching NaN cells"
+Workflow rerun matches saved table: 02_group_summary.csv,PASS,"Exact equality after pandas CSV parsing, including matching NaN cells"
+Workflow rerun matches saved table: 02_welch_test.csv,PASS,"Exact equality after pandas CSV parsing, including matching NaN cells"
+Comparison schema has 13 quantities,PASS,
+Raw recomputation: n parent_tertiary=1,PASS,
+Raw recomputation: mean G3 parent_tertiary=1,PASS,
+Raw recomputation: sample SD of G3 (ddof=1) parent_tertiary=1,PASS,
+Raw recomputation: n parent_tertiary=0,PASS,
+Raw recomputation: mean G3 parent_tertiary=0,PASS,
+Raw recomputation: sample SD of G3 (ddof=1) parent_tertiary=0,PASS,
+Raw recomputation: mean difference (1 minus 0) all students,PASS,
+Raw recomputation: standard error of the difference all students,PASS,
+Raw recomputation: Welch t statistic all students,PASS,
+Raw recomputation: Welch degrees of freedom all students,PASS,
+Raw recomputation: two-sided p-value all students,PASS,
+Raw recomputation: 95% CI lower limit all students,PASS,
+Raw recomputation: 95% CI upper limit all students,PASS,
+Excel source rows match raw: verifiche_iniziali.xlsx,PASS,
+Excel verifiche_iniziali.xlsx AH2,PASS,=AVERAGE(AG2:AG650)
+Excel verifiche_iniziali.xlsx AH3,PASS,"=COUNTIFS(AG2:AG650,0)"
+Excel verifiche_iniziali.xlsx AH4,PASS,=_xlfn.STDEV.S(G2:G650)
+Excel source rows match raw: verifica_risultato_principale.xlsx,PASS,
+Excel reconstructed exposure formulas,PASS,
+Excel reconstructed exposure values,PASS,
+Excel verifica_risultato_principale.xlsx AL2,PASS,"=COUNTIF($AI$2:$AI$650,1)"
+Excel verifica_risultato_principale.xlsx AL3,PASS,"=COUNTIF($AI$2:$AI$650,0)"
+Excel verifica_risultato_principale.xlsx AL4,PASS,"=AVERAGEIF($AI$2:$AI$650,1,$AG$2:$AG$650)"
+Excel verifica_risultato_principale.xlsx AL5,PASS,"=AVERAGEIF($AI$2:$AI$650,0,$AG$2:$AG$650)"
+Excel verifica_risultato_principale.xlsx AL6,PASS,=AL4-AL5
+Raw file unchanged during review,PASS,

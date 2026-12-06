@@ -1,0 +1,13 @@
+test_autonomous_scaled_tolerance (__main__.SubmissionFixTests.test_autonomous_scaled_tolerance) ... ok
+test_fractional_education_codes_are_rejected (__main__.SubmissionFixTests.test_fractional_education_codes_are_rejected) ... ok
+test_group_total_in_actual_report_template (__main__.SubmissionFixTests.test_group_total_in_actual_report_template) ... ok
+test_nonfinite_values_rejected (__main__.SubmissionFixTests.test_nonfinite_values_rejected) ... ok
+test_original_defect_is_reproduced (__main__.SubmissionFixTests.test_original_defect_is_reproduced) ... ok
+test_valid_synthetic_outputs_unchanged (__main__.SubmissionFixTests.test_valid_synthetic_outputs_unchanged) ... ok
+test_workflow_absolute_tolerance_large_value (__main__.SubmissionFixTests.test_workflow_absolute_tolerance_large_value) ... ok
+test_workflow_absolute_tolerance_small_p_value (__main__.SubmissionFixTests.test_workflow_absolute_tolerance_small_p_value) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.138s
+
+OK

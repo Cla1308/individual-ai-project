@@ -1,0 +1,39 @@
+read results/workflow/02_group_summary.csv: 3 rows (read-only, no rows filtered)
+read results/workflow/02_welch_test.csv: 12 rows (read-only, no rows filtered)
+read results/workflow/01_inspection_stats.csv: 5 rows (read-only, no rows filtered)
+read results/workflow/01_validation_checks.txt: 3767 chars (read-only)
+read results/workflow/02_welch_log.txt: 2669 chars (read-only)
+read results/autonomous/04_group_descriptives.csv: 2 rows (read-only, no rows filtered)
+read results/autonomous/04_welch_test.csv: 18 rows (read-only, no rows filtered)
+read results/autonomous/04_internal_consistency_check.csv: 13 rows (read-only, no rows filtered)
+read results/autonomous/04_validation_checks.txt: 1904 chars (read-only)
+read results/autonomous/04_completion_check.txt: 2254 chars (read-only)
+read results/autonomous/04_environment.txt: 1322 chars (read-only)
+read results/autonomous/04_model_calls.md: 4471 chars (read-only)
+read results/autonomous/04_sample_flow.csv: 3 rows (read-only, no rows filtered)
+read results/comparison/05_numeric_comparison.csv: 13 rows (read-only, no rows filtered)
+read results/verifiche_iniziali.xlsx sheet student-por: 3 cached cells (read-only)
+read results/verifica_risultato_principale.xlsx sheet student_por_prepared: 5 cached cells (read-only)
+read results/final_review/verification_summary.md: 2717 chars (read-only)
+read results/final_review/local_python_rerun/verification_summary.md: 2373 chars (read-only)
+[PASS] raw file SHA-256 matches the value recorded by the autonomous run - recorded a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f; current a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f
+[PASS] historical pre-correction archive exists - results/copia_run_autonomo_2026-11-26.zip
+[PASS] autonomous validation counts add up - total 12; pass 12; warn 0; fail 0
+[PASS] autonomous validation has no FAIL checks - FAIL 0
+[PASS] internal consistency: every quantity flagged YES - 13 of 13 YES; 0 not YES
+[PASS] internal consistency: every difference within its stated tolerance - largest absolute difference 5.68e-14
+[PASS] internal consistency: count differences are exact - count rows must have zero absolute difference
+[PASS] Excel initial checks agree with saved script values - 2 of 3 are exactly equal and the remaining 1 agree within the 1e-12 relative tolerance
+[PASS] Excel headline checks agree with saved workflow values - all 5 are exactly equal as stored doubles
+[PASS] workflow manual and library values agree within documented tolerance - tolerance 1e-09; t=0, p=0, CI low=0, CI high=0
+[PASS] workflow log records cross-check PASS - results/workflow/02_welch_log.txt
+[PASS] comparison has no substantive discrepancy - 0 substantive of 13
+[PASS] comparison classifications match recomputed classifications - recomputed with 1e-12 relative tolerance
+[PASS] comparison row counts add up - 8 + 5 + 0 vs 13
+[PASS] completion check: promised outputs present - promised 13; present 13; missing/empty 0
+[PASS] completion check: FAIL/consistency/raw flags - requires FAIL 0, consistency True, raw unchanged True
+wrote results/final/06_project_report.md (53880 chars)
+no rows were filtered, merged or dropped by this script
+raw file hash unchanged: True
+comparison: identical=8 negligible=5 substantive=0
+REPORT BUILD: SUCCESS
