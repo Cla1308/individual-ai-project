@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy>=1.11
+matplotlib>=3.9
+statsmodels
+openpyxl
