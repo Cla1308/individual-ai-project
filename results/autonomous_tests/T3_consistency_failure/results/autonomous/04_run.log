@@ -1,0 +1,84 @@
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  04_autonomous_analysis.py - autonomous run of the plan.md analysis
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  started_utc=2026-11-26T20:01:34Z
+[2026-11-26T20:01:34Z] INFO  script=C:\Users\user0\AppData\Local\Temp\t04_consistency_cr03gmdv\src\04_autonomous_analysis.py
+[2026-11-26T20:01:34Z] INFO  cwd=C:\Users\user0\AppData\Local\Temp\t04_consistency_cr03gmdv
+[2026-11-26T20:01:34Z] INFO  raw_input=C:\Users\user0\AppData\Local\Temp\t04_consistency_cr03gmdv\data\raw\student-por.csv
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  Step 1 - read raw data (no modification)
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  raw sha256 (before) = a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f
+[2026-11-26T20:01:34Z] INFO  raw size = 93220 bytes
+[2026-11-26T20:01:34Z] INFO  read 649 rows x 33 columns
+[2026-11-26T20:01:34Z] PASS  check V01 [PASS] column names and order match the documented 33 columns :: 33 columns, identical to data/README.md order
+[2026-11-26T20:01:34Z] PASS  check V02 [PASS] file shape matches data/README.md :: 649 rows x 33 columns
+[2026-11-26T20:01:34Z] PASS  check V03-Medu [PASS] required column 'Medu' has no missing values :: n_missing = 0
+[2026-11-26T20:01:34Z] PASS  check V03-Fedu [PASS] required column 'Fedu' has no missing values :: n_missing = 0
+[2026-11-26T20:01:34Z] PASS  check V03-G3 [PASS] required column 'G3' has no missing values :: n_missing = 0
+[2026-11-26T20:01:34Z] PASS  check V04-Medu [PASS] 'Medu' uses only documented codes 0-4, integral, none missing :: value_counts={0: 6, 1: 143, 2: 186, 3: 139, 4: 175}; non_numeric=0; unexpected_codes=none
+[2026-11-26T20:01:34Z] PASS  check V04-Fedu [PASS] 'Fedu' uses only documented codes 0-4, integral, none missing :: value_counts={0: 7, 1: 174, 2: 209, 3: 131, 4: 128}; non_numeric=0; unexpected_codes=none
+[2026-11-26T20:01:34Z] PASS  check V05 [PASS] G3 values are integral (no fractional grades) :: fractional_values=0, non_numeric=0, examples=none
+[2026-11-26T20:01:34Z] PASS  check V06 [PASS] G3 within the documented 0-20 scale :: min=0, max=19, outside_0_20=0, n_G3_eq_0=15 (retained)
+[2026-11-26T20:01:34Z] PASS  check V07 [PASS] no missing cells anywhere in the file :: total NA cells = 0
+[2026-11-26T20:01:34Z] PASS  check V08 [PASS] no exact duplicate rows :: duplicate rows = 0
+[2026-11-26T20:01:34Z] PASS  check V09 [PASS] raw file encoding is ASCII-clean (bears on README open question 5) :: non-ASCII bytes = 0 of 93220
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  Step 2 - validation gate
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  wrote results\autonomous\04_validation_checks.txt (1903 chars)
+[2026-11-26T20:01:34Z] INFO  raw sha256 (after)  = a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f
+[2026-11-26T20:01:34Z] INFO  raw file unchanged  = True
+[2026-11-26T20:01:34Z] INFO  validation gate PASSED - no missing or unexpected values in Medu, Fedu, G3
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  Step 3 - derive parent_tertiary and define the analysis sample
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  parent_tertiary counts: {0: 441, 1: 208}
+[2026-11-26T20:01:34Z] INFO  rows read = 649; rows with valid Medu/Fedu/G3 = 649; invalid = 0
+[2026-11-26T20:01:34Z] INFO  analysis sample = 649 rows; dropped = 0; reason = no invalid values found (no complete-case exclusion applied)
+[2026-11-26T20:01:34Z] INFO  G3 = 0 rows retained: 15 (plan.md: no established justification to exclude)
+[2026-11-26T20:01:34Z] INFO  wrote results\autonomous\04_sample_flow.csv (3 data rows)
+[2026-11-26T20:01:34Z] INFO  wrote data\derived\autonomous\student_por_analysis_sample.csv (649 rows)
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  Step 4 - group descriptives
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  parent_tertiary=1: n=208, mean=12.95673076923077, sd=3.1991926645549813, min=0.0, max=19.0, n_G3_0=4
+[2026-11-26T20:01:34Z] INFO  parent_tertiary=0: n=441, mean=11.410430839002268, sd=3.1285750525455565, min=0.0, max=19.0, n_G3_0=11
+[2026-11-26T20:01:34Z] INFO  difference (1 minus 0) = 1.5462999302285017
+[2026-11-26T20:01:34Z] INFO  wrote results\autonomous\04_group_descriptives.csv (2 data rows)
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  Step 5 - Welch two-sample t-test and two-sided 95% CI
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  t = 5.786845516843688
+[2026-11-26T20:01:34Z] INFO  Welch df = 397.781131428929
+[2026-11-26T20:01:34Z] INFO  p (two-sided) = 1.4551287962961769e-08
+[2026-11-26T20:01:34Z] INFO  95% CI for difference = [1.0209806399135284, 2.071619220543475]
+[2026-11-26T20:01:34Z] INFO  standard error of difference = 0.2672094711579406
+[2026-11-26T20:01:34Z] INFO  check: difference / se = 5.78684551684369 vs t = 5.786845516843688
+[2026-11-26T20:01:34Z] INFO  wrote results\autonomous\04_welch_test.csv (18 data rows)
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  Step 6 - internal consistency check (csv/math, same estimand)
+[2026-11-26T20:01:34Z] INFO  ==============================================================================
+[2026-11-26T20:01:34Z] INFO  re-read data\derived\autonomous\student_por_analysis_sample.csv: 649 records
+[2026-11-26T20:01:34Z] INFO  csv counts: parent_tertiary=1 -> 208, parent_tertiary=0 -> 441
+[2026-11-26T20:01:34Z] INFO  recomputed with csv/math + scipy.stats.t quantile:
+[2026-11-26T20:01:34Z] INFO    n1 = 208
+[2026-11-26T20:01:34Z] INFO    n0 = 441
+[2026-11-26T20:01:34Z] INFO    mean1 = 13.45673076923077
+[2026-11-26T20:01:34Z] INFO    mean0 = 11.410430839002268
+[2026-11-26T20:01:34Z] INFO    sd1 = 3.1991926645549813
+[2026-11-26T20:01:34Z] INFO    sd0 = 3.1285750525455565
+[2026-11-26T20:01:34Z] INFO    diff = 1.5462999302285017
+[2026-11-26T20:01:34Z] INFO    se = 0.2672094711579406
+[2026-11-26T20:01:34Z] INFO    t = 5.78684551684369
+[2026-11-26T20:01:34Z] INFO    df = 397.7811314289289
+[2026-11-26T20:01:34Z] INFO    p = 1.4551287962961658e-08
+[2026-11-26T20:01:34Z] INFO    tcrit = 1.9659456232540145
+[2026-11-26T20:01:34Z] INFO    ci_low = 1.0209806399135286
+[2026-11-26T20:01:34Z] INFO    ci_high = 2.0716192205434747
+[2026-11-26T20:01:34Z] INFO  wrote results\autonomous\04_internal_consistency_check.csv (13 data rows)
+[2026-11-26T20:01:34Z] INFO  internal consistency check: all quantities agree = False
+[2026-11-26T20:01:34Z] INFO  wrote results\autonomous\04_consistency_failure.txt (1487 chars)
+[2026-11-26T20:01:34Z] ERROR STOP: internal consistency check FAILED for 1 quantity(ies): ['mean_G3_parent_tertiary_1']
+[2026-11-26T20:01:34Z] ERROR No figure, interpretation, completion check or manifest was written. This run must not be presented as successful.
+[2026-11-26T20:01:34Z] ERROR RUN FAILED: internal consistency check

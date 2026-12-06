@@ -1,0 +1,53 @@
+# Step 2 log — 02_welch_g3.py
+# run started: 2026-11-26T11:27:51
+# random seed: 42 (fixed per AGENTS.md; no randomness used)
+# pandas 3.1.1 | numpy 2.5.4 | scipy 1.18.1
+# python 3.13.2
+
+## Model information
+- Producing agent: OpenCode agent (interactive coding session).
+- Agent model name reported by the harness: GLM-5.3-Flash Free (provider: opencode).
+- Agent runtime/build version: unknown (not exposed to the agent).
+- This Python script itself makes NO LLM calls (no model API calls, no API keys used).
+- Model/version information for the script itself: unknown / not applicable.
+
+## Sample (no filters, no merges, no drops applied)
+- data\derived\workflow\student_por_prepared.csv: 649 rows x 34 columns
+- G3 == 0 rows retained per plan.md (no exclusions).
+- parent_tertiary counts: 0 -> 441, 1 -> 208, sum -> 649
+- rows with G3 == 0 present in analysis sample: 15
+
+## Group summary (computed from data)
+- parent_tertiary = 1: n=208, mean=np.float64(12.95673076923077), sample SD (ddof=1)=np.float64(3.1991926645549813)
+- parent_tertiary = 0: n=441, mean=np.float64(11.410430839002268), sample SD (ddof=1)=np.float64(3.1285750525455565)
+- mean difference (1 - 0) = np.float64(1.5462999302285017)
+
+(display rounding, 3 dp: n1=208, m1=12.957, s1=3.199, n0=441, m0=11.41, s0=3.129, diff=1.546)
+
+## Welch test — manual calculation
+- standard error of the difference: np.float64(0.2672094711579406)
+- t statistic: np.float64(5.78684551684369)
+- Welch degrees of freedom: np.float64(397.7811314289289)
+- two-sided p-value: np.float64(1.4551287962961658e-08)
+- two-sided 95% CI for the mean difference (1 - 0): [np.float64(1.0209806399135286), np.float64(2.0716192205434747)] (t critical value np.float64(1.9659456232540145))
+
+## Cross-check: manual Welch vs scipy.stats.ttest_ind(equal_var=False)
+- library t statistic: 5.78684551684369 | match: True
+- library two-sided p-value: 1.4551287962961658e-08 | match: True
+- library 95% CI: [1.0209806399135286, 2.0716192205434747] | match low: True, match high: True
+- overall cross-check: PASS (agreement to <= 1e-9)
+
+- full-precision summary written to: results\workflow\02_group_summary.csv
+
+- full-precision test results written to: results\workflow\02_welch_test.csv
+
+- figure written to: results\workflow\02_group_means_figure.png
+- figure distinguishes individual-group-mean CIs (left) from the Welch CI for the difference (right); no significance assessment by interval overlap.
+
+## Files produced
+- results\workflow\02_group_summary.csv
+- results\workflow\02_welch_test.csv
+- results\workflow\02_group_means_figure.png
+- results\workflow\02_welch_log.txt
+
+# run finished: 2026-11-26T11:27:51 — cross-check PASSED

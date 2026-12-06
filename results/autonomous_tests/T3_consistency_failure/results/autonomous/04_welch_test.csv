@@ -1,0 +1,19 @@
+quantity,value,notes
+test,Welch two-sample t-test (unequal variances),
+alternative,two-sided,
+alpha,0.05,1 - confidence level
+n_parent_tertiary_1,208,students with Medu=4 or Fedu=4
+n_parent_tertiary_0,441,all other students
+mean_G3_parent_tertiary_1,12.95673076923077,"grade points, 0-20 scale"
+mean_G3_parent_tertiary_0,11.410430839002268,"grade points, 0-20 scale"
+sd_G3_parent_tertiary_1,3.1991926645549813,"sample SD, ddof=1"
+sd_G3_parent_tertiary_0,3.1285750525455565,"sample SD, ddof=1"
+difference_mean_G3,1.5462999302285017,"mean(1) - mean(0), grade points"
+se_difference,0.2672094711579406,sqrt(s1^2/n1 + s0^2/n0)
+t_statistic,5.786845516843688,statsmodels CompareMeans.ttest_ind
+df_welch_satterthwaite,397.781131428929,Welch-Satterthwaite approximation
+p_value_two_sided,1.4551287962961769e-08,not used for the plan.md verdict
+ci95_low,1.0209806399135284,"two-sided 95% CI, Welch df"
+ci95_high,2.071619220543475,"two-sided 95% CI, Welch df"
+estimator_source,statsmodels.stats.weightstats.CompareMeans,usevar='unequal'
+distribution_source,scipy.stats.t (via statsmodels),"t distribution, Welch df"

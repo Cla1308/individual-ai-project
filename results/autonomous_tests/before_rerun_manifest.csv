@@ -1,0 +1,16 @@
+path,exists,bytes,sha256,generated_by,checked_utc
+results/autonomous/04_run.log,YES,10557,d2d3d64251dfbd60076dd9f78b4934a2c18f23d284046454851eba195f0563ad,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_environment.txt,YES,1322,8516c3308a6a624aae8663ba87d78863e616202e544677b928437f81240e1a46,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_available_models.csv,YES,2196,e95416718b398ad87b3e32c1f0ee63da0c3dcc5a3ed1b5aa2da40425f523fb93,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_model_calls.md,YES,4471,d90d7d4b2af9747b7176e7f46598f915f7d9dcec0fa5c781eeb1a39a4fe483c8,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_validation_checks.txt,YES,1812,2e7f9f2e8ae02e4dd0f6449e84dbc654e09e3ee66a602f526ff331001cc9a293,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_sample_flow.csv,YES,351,5243d6586e732b29ad981f8173c6da548c895c04d14b7656afc32988456639a7,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_group_descriptives.csv,YES,252,5787d0cb440db4049372e3182132166f17d6be1bf6b717b1ef495676db350061,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_welch_test.csv,YES,1105,588580251265025d61ec37d490d5418e732f9109cfaa9c0a0a56a1ecca5dc391,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_internal_consistency_check.csv,YES,1139,cda7c7b28292237d8c36c94caf049344a7f1bf0f76ebfeed2330e804ab751e8d,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_figure_g3_by_parent_tertiary.png,YES,59133,c03bd9d2eb641d4830a0c30219c4de1fec96498026af01888e52eeeb4b8e947f,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_implementation_choices.md,YES,6020,6938faa5c263c3080ae200724e41cf6424a78d8dd0f573741c771118f1cd959a,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_interpretation.md,YES,4281,d2d9c90ff7667ce4ceed342b55271c1a748f6556f4495e02b2f785f7ac9e52b5,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+data/derived/autonomous/student_por_analysis_sample.csv,YES,10219,c2f0021afd2d9451d5bf39458e5f17e7adef9b6b8c97c123b30d093526480d67,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_completion_check.txt,YES,2254,24c1c56d8a38b669603c1c9b5b1a237d1a4c7b801d4ab14c0298576c03f751f6,src/04_autonomous_analysis.py,2026-11-26T12:00:05Z
+results/autonomous/04_output_manifest.csv,YES,,,src/04_autonomous_analysis.py,"self-referential: written last, own hash not recorded"

@@ -1,0 +1,35 @@
+T1_valid
+==============================================================================
+temp_dir: C:\Users\user0\AppData\Local\Temp\t04_valid___jkqxej
+exit_code: 0
+script_sha256: 381303673aa52c4dabc324ba8387fa2df88c7d9fb3d82233f0d441f0d775158d
+
+[PASS] exit code 0: got 0
+[PASS] promised file 04_run.log: exists=True
+[PASS] promised file 04_environment.txt: exists=True
+[PASS] promised file 04_available_models.csv: exists=True
+[PASS] promised file 04_model_calls.md: exists=True
+[PASS] promised file 04_validation_checks.txt: exists=True
+[PASS] promised file 04_sample_flow.csv: exists=True
+[PASS] promised file 04_group_descriptives.csv: exists=True
+[PASS] promised file 04_welch_test.csv: exists=True
+[PASS] promised file 04_internal_consistency_check.csv: exists=True
+[PASS] promised file 04_figure_g3_by_parent_tertiary.png: exists=True
+[PASS] promised file 04_implementation_choices.md: exists=True
+[PASS] promised file 04_interpretation.md: exists=True
+[PASS] promised file 04_completion_check.txt: exists=True
+[PASS] 04_group_descriptives.csv identical to verified project output: test=5787d0cb440db404 project=5787d0cb440db404
+[PASS] 04_welch_test.csv identical to verified project output: test=588580251265025d project=588580251265025d
+[PASS] 04_internal_consistency_check.csv identical to verified project output: test=cda7c7b28292237d project=cda7c7b28292237d
+[PASS] 04_sample_flow.csv identical to verified project output: test=5243d6586e732b29 project=5243d6586e732b29
+[PASS] 04_available_models.csv identical to verified project output: test=e95416718b398ad8 project=e95416718b398ad8
+[PASS] interpretation contains 12.9567: 
+[PASS] interpretation contains 11.4104: 
+[PASS] interpretation contains +1.5463: 
+[PASS] interpretation contains 5.7868: 
+[PASS] interpretation contains 397.7811: 
+[PASS] interpretation contains [1.0210, 2.0716]: 
+[PASS] interpretation contains supports the predicted positive association: 
+
+extra:
+  note = numbers compared byte-wise with results/autonomous

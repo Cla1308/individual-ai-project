@@ -1,0 +1,20 @@
+T3_consistency_failure
+==============================================================================
+temp_dir: C:\Users\user0\AppData\Local\Temp\t04_consistency_cr03gmdv
+exit_code: 4
+script_sha256: 381303673aa52c4dabc324ba8387fa2df88c7d9fb3d82233f0d441f0d775158d
+
+[PASS] exit code 4: got 4
+[PASS] failure evidence written: 
+[PASS] failure file says FAILED: 
+[PASS] failure file names the quantity: 
+[PASS] consistency CSV kept as evidence: 
+[PASS] consistency CSV has a NO row: 
+[PASS] no figure: 
+[PASS] no interpretation: 
+[PASS] no completion check: 
+[PASS] no manifest: 
+[PASS] log records run failure: 
+
+extra:
+  fault_injection = welch_from_scratch mean1 shifted by +0.5 in the check path only

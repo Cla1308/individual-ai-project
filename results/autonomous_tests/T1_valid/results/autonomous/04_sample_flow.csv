@@ -1,0 +1,4 @@
+step,n_rows,n_dropped,reason,evidence_file
+raw file read,649,0,none,data/raw/student-por.csv
+schema and value-domain validation,649,0,all checks passed; no missing or unexpected Medu/Fedu/G3 values,04_validation_checks.txt
+"analysis sample (valid Medu, Fedu, G3)",649,0,no complete-case exclusion applied; G3 = 0 rows retained (15),04_sample_flow.csv

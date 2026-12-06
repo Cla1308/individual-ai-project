@@ -1,0 +1,20 @@
+T2_fractional_G3
+==============================================================================
+temp_dir: C:\Users\user0\AppData\Local\Temp\t04_fractional_0vmwasv1
+exit_code: 1
+script_sha256: 381303673aa52c4dabc324ba8387fa2df88c7d9fb3d82233f0d441f0d775158d
+
+[PASS] exit code 1: got 1
+[PASS] validation report written: 
+[PASS] V05 FAIL recorded: 
+[PASS] fractional value 10.5 reported: 
+[PASS] no derived dataset written: 
+[PASS] no welch output: 
+[PASS] no figure: 
+[PASS] no interpretation: 
+[PASS] no manifest: 
+[PASS] log records validation failure: 
+[PASS] no truncation message: 
+
+extra:
+  mutation = one G3 changed from 10 to 10.5

@@ -1,0 +1,13 @@
+provider_id,model_id,model_name,variants,version,is_running_model,source
+opencode,deepseek-v4.1-flash-free,DeepSeek V4.1 Flash Free,catalogue lists low|high|max; variant in use unknown (not exposed to the agent),unknown (provider publishes no version string),YES,session metadata
+opencode,seaglass-alpha-free,Seaglass Alpha Free,minimal|low|medium|high|xhigh|max,unknown (no version string published),no,"tools.opencode.models snapshot, released 2026-11-26, status active"
+opencode,tidepool-alpha-free,Tidepool Alpha Free,minimal|low|medium|high|xhigh|max,unknown (no version string published),no,"tools.opencode.models snapshot, released 2026-11-18, status active"
+opencode,hy4-flash-free,Hy4 flash Free,none|high,unknown (no version string published),no,"tools.opencode.models snapshot, released 2026-11-16, status active"
+opencode,iceman-free,Iceman Free,none,unknown (no version string published),no,"tools.opencode.models snapshot, released 2026-11-06, status active"
+opencode,flint-40b-free,Flint 40B Free,low|medium|high|xhigh|max,unknown (no version string published),no,"tools.opencode.models snapshot, released 2026-10-21, status active"
+opencode,deepseek-v4.1-flash-free,DeepSeek V4.1 Flash Free,low|high|max,unknown (no version string published),YES,"tools.opencode.models snapshot, released 2026-10-17, status active"
+opencode,nemotron-3.5-super-vl-free,Nemotron 3.5 Super VL Free,none|minimal|low|medium|high|xhigh,unknown (no version string published),no,"tools.opencode.models snapshot, released 2026-10-15, status active"
+opencode,beam-free,Beam Free,low|medium|high|xhigh|max,unknown (no version string published),no,"tools.opencode.models snapshot, released 2026-10-05, status active"
+opencode,mimo-v2.6-flash-free,MiMo-V2.6-Flash Free,none,unknown (no version string published),no,"tools.opencode.models snapshot, released 2026-09-22, status active"
+opencode,nemotron-3.5-lightning-free,Nemotron 3.5 Lightning Free,none,unknown (no version string published),no,"tools.opencode.models snapshot, released 2026-08-11, status active"
+opencode,big-pickle,Big Pickle,none,unknown (no version string published),no,"tools.opencode.models snapshot, released 2025-10-17, status active"

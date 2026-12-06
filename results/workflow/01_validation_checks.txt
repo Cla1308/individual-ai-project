@@ -1,0 +1,90 @@
+# Step 1 validation log — 01_inspect_prepare.py
+# run started: 2026-11-26T12:15:59
+# random seed: 42 (fixed per AGENTS.md; no randomness used)
+# pandas 3.1.1 | numpy 2.5.4 | scipy 1.18.1
+# python 3.13.2
+
+## Model information
+- Producing agent: OpenCode agent (interactive coding session).
+- Agent model name reported by the harness: GLM-5.3-Flash Free (provider: opencode).
+- Agent runtime/build version: unknown (not exposed to the agent).
+- This Python script itself makes NO LLM calls (no model API calls, no API keys used).
+- Model/version information for the script itself: unknown / not applicable.
+
+## Input file
+- data/raw/student-por.csv: 649 rows x 33 columns (computed from file)
+- check vs expected reference value of 649 rows: PASS
+
+## Missing values, whole file (aggregate counts)
+- total NA cells: 0
+- columns with NA > 0: none
+
+## Dtypes (all 33 columns)
+- school: str
+- sex: str
+- age: int64
+- address: str
+- famsize: str
+- Pstatus: str
+- Medu: int64
+- Fedu: int64
+- Mjob: str
+- Fjob: str
+- reason: str
+- guardian: str
+- traveltime: int64
+- studytime: int64
+- failures: int64
+- schoolsup: str
+- famsup: str
+- paid: str
+- activities: str
+- nursery: str
+- higher: str
+- internet: str
+- romantic: str
+- famrel: int64
+- freetime: int64
+- goout: int64
+- Dalc: int64
+- Walc: int64
+- health: int64
+- absences: int64
+- G1: int64
+- G2: int64
+- G3: int64
+
+## Validation of Medu, Fedu, G3
+- Medu: missing=0, observed codes=[0, 1, 2, 3, 4], allowed=[0, 1, 2, 3, 4] (documented codes 0-4)
+- Fedu: missing=0, observed codes=[0, 1, 2, 3, 4], allowed=[0, 1, 2, 3, 4] (documented codes 0-4)
+- G3: missing=0, observed values=[0, 1, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+- G3: out-of-range (documented scale 0-20)=[], non-integer=0
+- G3: rows with G3 == 0: 15 (computed from file) — check vs expected reference 15: PASS
+
+## Descriptive statistics (n, mean, sample SD ddof=1, min, quartiles, max)
+- G3: n=649, mean=np.float64(11.906009244992296), std_sample=np.float64(3.230656242804805), min=np.float64(0.0), max=np.float64(19.0)
+- Medu: n=649, mean=np.float64(2.514637904468413), std_sample=np.float64(1.134551999953317), min=np.float64(0.0), max=np.float64(4.0)
+- Fedu: n=649, mean=np.float64(2.3066255778120186), std_sample=np.float64(1.099930911140803), min=np.float64(0.0), max=np.float64(4.0)
+- studytime: n=649, mean=np.float64(1.9306625577812018), std_sample=np.float64(0.829509574636615), min=np.float64(1.0), max=np.float64(4.0)
+- absences: n=649, mean=np.float64(3.6594761171032357), std_sample=np.float64(4.640758808397153), min=np.float64(0.0), max=np.float64(32.0)
+- full-precision statistics written to: results\workflow\01_inspection_stats.csv
+(display rounding, 3 dp: G3: mean=11.906, sd=3.231, Medu: mean=2.515, sd=1.135, Fedu: mean=2.307, sd=1.1, studytime: mean=1.931, sd=0.83, absences: mean=3.659, sd=4.641)
+
+## Creation of parent_tertiary (after successful validation)
+- Definition per plan.md: 1 if Medu == 4 OR Fedu == 4, else 0. No recoding of Medu/Fedu and no exclusions applied.
+- parent_tertiary counts (aggregate): 0 -> 441, 1 -> 208, sum -> 649
+- rows with Medu == 4: 175; rows with Fedu == 4: 128; rows with both: 95
+
+## Row-count reconciliation
+- rows after original read: 649
+- filters applied: none; merges applied: none; drops applied: none (no row counts changed; reason: plan.md retains G3 == 0 and no exclusions)
+- rows at write time: 649 (PASS: unchanged)
+- re-read data\derived\workflow\student_por_prepared.csv: 649 rows x 34 columns
+- reconciliation vs original row count and derived values: PASS
+
+## Files produced
+- results\workflow\01_inspection_stats.csv
+- results\workflow\01_validation_checks.txt
+- data\derived\workflow\student_por_prepared.csv
+
+# run finished: 2026-11-26T12:15:59 — all checks PASSED
